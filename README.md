@@ -1,16 +1,23 @@
-## Hi there 👋
+# Sup, I'm RahmiCiula3353 💻
 
-<!--
-**RahmiCiula3353/RahmiCiula3353** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning, building, repeating. Mobile developer.
 
-Here are some ideas to get you started:
+> Researcher | PHP. Always shipping something. Enjoys traveling and cats. 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** Bash, TypeScript, Python & SQL, TypeScript & Next.js, SQL & PostgreSQL
+
+### Who am I
+
+- 🔭 Currently building a self-hosted dashboard
+- 🌱 Learning Spanish and Arabic
+
+### Languages
+
+- Conversational Estonian
+
+### On my radar
+
+- CSS
+- automation
+
+_Thanks for reading — feel free to look around._
